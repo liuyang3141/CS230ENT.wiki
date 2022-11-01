@@ -1,6 +1,4 @@
-# Company
-
-## Veracity
+# Veracity
 
 # Long-Term Vision Statement
 
