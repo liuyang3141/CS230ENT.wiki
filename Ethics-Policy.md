@@ -1,0 +1,36 @@
+# Core Items
+
+
+#### We Are Not The Arbiter of Facts
+
+Although Veracity aims to provide an easy, time saving, and unbiased way for people to differentiate between fact and fiction in multiple media formats, we do not decide what is fact and what is fiction. That responsibility ultimately rests with the people, and our platform is just a tool in our collective path of discovery. We will however, offer a procedure for users that disagree with Veracity's analysis. Users who disagree with any given result provided by Veracity can contest it by submitting their credible sources that argue for a different set a facts. We will have a dedicated team devoted to ensuring that all credible contested results are investigated, and if it is proved that our results are wrong, we will notify the user of our decision to correct our result, and credit the result to the user in future searches. The user will have the ability to choose between using their real name, username, or a general mention that protects the user's privacy.
+
+
+#### Civility
+
+We realize that the core function of Veracity will not render a favorable view for all involved, as deciding something is factual can include other views on the subject matter being labeled not factual. However, due to the incivility of our current society, where so many things are dramatized, hyperbolized, and politicized, people's emotions can run high, leading to incivility. We Veracity will make a best efforts to remain unbiased and civil in all matters of conduct.
+
+#### Communication
+
+Veracity will send a monthly newsletter to keep our users up to date on the progress of our current and upcoming projects, events that we will host, as well as any relevant news from Veracity and our partners. Our users will have the option to select which categories of information they receive from the monthly newsletter or opt out entirely.
+
+
+#### Privacy
+
+User queries will be tied to their account for the purposes of targeted advertising and nothing else. Employees at Veracity will not have the ability to look at user search histories without going through a strict approval process. The scope of reasons for why an employee will need to look through user search histories will be limited to only the creation of demographics for advertisement. Although one of the income streams at Veracity is from advertisement, we will never sell our database of user information to third parties. What we will do is asked our advertising partners what demographic they'd like to target, then we'd disburse the ads to our users based on that criteria.
+
+
+#### Financial Disclosure
+
+At Veracity, we believe in transparency. In order to assure our users the information they receive won't be biased, we will make a monthly post of all streams of income along with their dollar amount on our website. Users can be assured that our donors will have no sway over the decisions of the company and the information we provide.
+
+
+# Board
+
+
+#### Ladar Levison
+
+Ladar founded Lavabit in 2004, a company that provides an open source end to end encryption for email. He is currently one of two people on the management team at Lavabit. Mr.Levison is proficient in 50 software and internet technologies such as FileNet, MySQL, IMAP, JSON, and Web Standards. Ladar Levison would be a good fit as a board member for Veracity because of his unwavering dedication to ethics in computing, specifically concerning government overreach in violating privacy rights of internet users. Mr.Levison refused the FBI's order to turn over Lavabit's SSL private keys in connection with the Edward Snowden investigation. As a consequence, Mr.Levison suspended operations at Lavabit in 2013 in order to protect the privacy of its user base. Mr.Levison's ethical values and experience in dealing with government interference will be invaluable to Veracity in navigating potential pitfalls as decision about how to ethically employ our machine learning and AI technology, revenue generation using user information, and procedures in keeping our user's information private.
+
+Research Brian Acton
+
