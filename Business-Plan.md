@@ -84,49 +84,6 @@ Many websites have a donation page, such as factcheck.org.
 </tbody>
 </table>
 
-## Terry Tek
-<table width="100%">
-<tbody>
-<tr>
-<td width=400>
-<img src="https://github.com/liuyang3141/CS230-Entrepreneurism-Ethics/blob/main/terry%20profile%20pic.jpg" width=450 height=250>
-</td>
-<td> Terry is a 3rd year computer science major at CSU East Bay. Like Yang, Terry has a deeprooted passion in social issues because this modern day society has treated people very unfairly and he seeks to fight for change in society. By combining his passion for technology and equality in society, Terry seeks contributions to Veracity that will better advance the human race and will fight misinformation and maintain integrity for the greater good.
-</td>
-</tr>
-</tbody>
-</table>
-
-## Quan Luu
-<table width="100%">
-<tbody>
-<tr>
-<td width=400>
-<img src="https://github.com/liuyang3141/CS230-Entrepreneurism-Ethics/blob/6a94fcb3724f97930bdf98e34d02957ef7a21477/quan.jpg" width=300 height=300>
-</td>
-
-
-<td>Quan is a 4th-year computer science major at CSU East Bay. Quan was inspired by Yang's and Terry's passion for social issues and hopes to contribute as much as possible to Veracity.
-</td>
-</tr>
-</tbody>
-</table>
-
-
-
-
-## Juan Rodriguez
-<table width="100%">
-<tbody>
-<tr>
-<td width=400>
-<img src="https://github.com/liuyang3141/CS230-Entrepreneurism-Ethics/blob/main/Juan%20profile%20pic.jpg" width=500 height=300>
-</td>
-<td> Juan is a 4th year computer science major at California State University. With all the issues America is facing right now, Juans goal is to ensure that no issues goes unresolved. Juan seeks to help innovation at Veracity to help advance the growing fight against misinformation.
-</td>
-</tr>
-</tbody>
-</table>
 
 # Strategy
 
