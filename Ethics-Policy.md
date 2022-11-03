@@ -34,5 +34,5 @@ Ladar founded Lavabit in 2004, a company that provides an open source end to end
 
 #### Cynthia Breazeal
 
-
+Cynthia Breazeal is a professor of media and arts sciences, the dean for digital learning director, as well as founder and a director of the Personal Robots group at the Media Lab in MIT. Cynthia founded the company Jibo, based in Boston, MA, in 2014. Jibo produces a social companion robot aimed at helping children, students, and the elderly, as well as people in the healthcare and education by improving their mood, and social and cognitive abilities. She holds a doctorate in both Electrical Engineering and Computer Science from MIT. Her insight in development of AI, robotics, and furthering the social and psychological understanding of human and machine interactions would be critical in the development of the Veracity AI and machine learning project. Veracity shouldn't be an automaton that just spits out factual information, Veracity should have a pleasant personality that's inviting, trustworthy, humble, and caring. These traits can help assuage AI phobia, and garner a deeper connection with our user base.
 
