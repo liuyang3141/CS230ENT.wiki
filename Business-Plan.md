@@ -5,12 +5,13 @@
 ## Goals
 
 
-Create a non-profit organization with the goal to make it easier for our users to get to the facts quickly and reliably in a world where misinformation, half truths, deep fakes, and lies abound. Currently, many people rely on search engines and social media as a source of information. However, these sources provide a different set of search results based on criteria such as user, their preferences, and location, etc. With the aid of Veracity, users have another tool at their disposal to make informed decisions. They can use Veracity to fact check a tweet, a Facebook post, political pundit, news organization, a pod caster, or a blogger. Veracity will rate sources of information based on a familiar five star system. In addition, Veracity will highlight portions of the article, time stamp video and audio that it finds to be problematic, and provide a list of credible and verifiable sources that confirm or contradict an article of information that it rates. Veracity will employ software scientists and engineers to create a system to analyze articles of information and compare them with a database of facts/information gathered by our team of dedicated journalists and reporters with a passion for the company's vision. Users can submit their articles of information for analysis through our website that operates much like a search engine. Veracity reporter and journalists will devote their resources on subjects that users search for the most, therefore, Veracity can truly deliver information that our users want. Veracity will initially cover local politics in California, then we will expand with added features such as interviews of local members of government and its analysis on podcasts, which will eventually be upgraded to video interviews. Veracity will expand to include additional states based on user preference, and will eventually provide national coverage of politics. Moreover, Veracity will also expand topic of search outside of politics at some point. Veracity will eventually be an aggregate of a web site for information verification, political analysis on podcasts, and video political news.
+Create a non-profit company with the goal of verifying articles of information for facts and falsehoods easily, quickly and reliably in a world where misinformation, half truths, deep fakes, and lies abound. Currently, many people rely on search engines and social media as a source of information. However, these sources provide a different set of search results based on criteria such as user, their search history, location, etc. With the aid of Veracity, users have another tool at their disposal to make informed decisions. They can use Veracity to fact check a tweet, a Facebook post, political pundit, news organization, a pod caster, or a blogger. Veracity will rate sources of information based on a familiar five star system. In addition, Veracity will highlight portions of the article, time stamp video and audio that it finds to be problematic, and provide a list of credible and verifiable sources that confirm or contradict an article of information. Veracity will employ pioneers in AI, machine learning, data scientists and software engineers to create a system to analyze articles of information and compare them with a database of facts/information gathered by our team of dedicated journalists and reporters with a passion for the company's vision. The Veracity system will not just be an AI, but one with personality. The Veracity AI will interact with our user base during each visit to ensure a pleasant and helpful experience. Users can submit their articles of information for analysis through our website that operates much like a search engine. Veracity reporter and journalists will devote their resources on subjects that users search for the most, therefore, Veracity can truly deliver information relevant to our users base. Veracity will initially cover local politics in California, then we will expand with added features such as interviews of local members of government and its analysis on podcasts, which will eventually be upgraded to video interviews. Veracity will expand to include additional states based on user preference, and will eventually provide national coverage of politics. Moreover, Veracity will also expand topic of search outside of politics at some point. Veracity will eventually be a search engine that people can rely on for factual information. Search results won't exclude website with non-factual content, but it will be sorted by our five star rating system where the rated results will appear at the top of the list. 
 
 ## Origins
 
 
 Since the 2016 presidential election, there has never been a time when our country's been more divided, except for periods before and during the American Civil War. One of the main reasons for our division is that our political parties seem to be operating on separate sets of information. These sets of information distributed by the mass media are sometimes designed to vilify the other party with hyperbole, half truths, misleading information, lies, and memes of political candidates and policies designed to confuse and enrage voters. The consequences of such actions were on display during the January 6th 2021 attack on the U.S. Capitol. It was clear that the path our country was on is no tenable, and something had to change and be done.
+
 
 ## Purpose, Values, and Mission
 
@@ -28,8 +29,6 @@ Our mission is to, as much as possible and ethical, compile a comprehensive set 
 
 # External Opportunities That Exist
 
-**here are some ideas you may consider:**
-
 
 ## Co-marketing
 
@@ -37,6 +36,7 @@ Source of information can pay a nominal fee to use our company logo along with a
 
 
 ## Crowd funding
+
 
 GoFundMe - https://www.gofundme.com/ 
 
@@ -48,6 +48,7 @@ Mightcause - https://www.mightycause.com/
 
 
 ## Non-profit VC
+
 
 Andreessen Horowitz's Talent x Opportunity Initiative - https://a16z.com/talent-x-opportunity/
 
@@ -86,6 +87,7 @@ Many websites have a donation page, such as factcheck.org.
 
 
 # Strategy
+
 
 Veracity 4 Year OKR - https://docs.google.com/presentation/d/1WV3Tfn2tDKKUukeKIXKHiS0n48bUYaVvHpz6ke54a7o/edit?usp=sharing
 
