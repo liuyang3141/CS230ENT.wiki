@@ -89,7 +89,7 @@ Many websites have a donation page, such as factcheck.org.
 # Strategy
 
 
-Veracity 4 Year OKR - https://docs.google.com/presentation/d/1TCuVdZ816sJjiGzCbhme3hij5pRQzNg6Xp8zD-aRal4/edit?usp=sharing
+Veracity 6 Year OKR - https://docs.google.com/presentation/d/1TCuVdZ816sJjiGzCbhme3hij5pRQzNg6Xp8zD-aRal4/edit?usp=sharing
 
 Case Studies -
 
