@@ -38,4 +38,4 @@ Cynthia Breazeal is a professor of media and arts sciences, the dean for digital
 
 #### Daisy Veerasingham
 
-Daisy Veerasingham became president and CEO of The Associated Press in 2021. She goal is helping the AP news agency to remain as the go to source for neutral fact based journalism. Daisy started as a sales director for the AP in 2004, and helped convert AP's video business into a digital live feed format. Her experience in AP will be instrumental in the formation of the journalism wing of Veracity, as well as the operations of the podcasts and video interviews segments.
+Daisy Veerasingham became president and CEO of The Associated Press in 2021. She goal is helping the AP news agency to remain as the go to source for neutral fact based journalism. Daisy started as a sales director for the AP in 2004, and helped convert AP's video business into a digital live feed format. Her experience in AP will be instrumental in the formation and operation of the journalism wing of Veracity. Her expertise will serve the operations of the podcasts and video interviews segments well.
