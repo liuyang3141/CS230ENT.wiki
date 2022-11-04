@@ -1,6 +1,5 @@
 # Experimentation
 
-(to test OKRs of Strategry) - restate your Strategy from the Business Proposal in terms of a series of experiments that the company will perform to test ideas.EXPRESS in DETAIL how you can cheaply create prototype (does not have to be functional...think outside box) to use in your experiments. Tell what TOOLS can you use to create your experiments. Tell how can you involve potential customers in your experiments. These Experiments will implement the measurables to see if you are successfully achieving your goals (OKRs)
 
 The key results below can be measured with built in data tracking metric in our app and website to count number of active users at any given time, how many register users we have, how many views and listens for video interviews and podcast analysis that includes the duration of each individual view or listen.
 
