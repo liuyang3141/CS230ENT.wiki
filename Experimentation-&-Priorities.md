@@ -20,4 +20,4 @@ number of verified counter claims / total number of results provided to all user
 
 # Priorities
 
-As Veracity is a non-profit company, the most important step is to achieve net neutral revenue as soon as possible. This step needs to happen before we run out of capital, and it is an important milestone to gauge if the company is viable.
+As Veracity is a non-profit company, the most important step is to achieve net neutral revenue as soon as possible. This step needs to happen before we run out of capital, and it is an important milestone to gauge if the company is viable. We plan to achieve net neutral revenue by providing interesting and easy to consume content such as podcasts that people can listen to on their commute to work, streaming video from our website so users can watch at their convenience, and we encourage user participation in development of our database by allowing users can fact check us as we fact check the world.
