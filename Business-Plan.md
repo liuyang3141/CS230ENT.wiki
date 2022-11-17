@@ -44,16 +44,17 @@ Mightycause - https://www.mightycause.com/
 
 ## Non-profit VC
 
-### Andreessen Horowitz's Talent x Opportunity Initiative - https://a16z.com/talent-x-opportunity/
+Andreessen Horowitz's Talent x Opportunity Initiative - https://a16z.com/talent-x-opportunity/
 
 Talent x Opportunity Initiative focuses on funding emerging cultural geniuses because this is an area with a lack of resource and development compared to the technology field.
 
-### Bill & Melinda Gates Foundation - https://www.gatesfoundation.org/
+
+Bill & Melinda Gates Foundation - https://www.gatesfoundation.org/
 
 The Bill & Melinda Gates Foundation has a program called The Opportunity Atlas with the aim to increase economic mobility for Americans. The foundation employed experts to separate myth from reality at the granular scale to map out mobility opportunities in America. Our goals align with their drive for facts and their heavy emphasis on medical/health research and development. Because the social division created due to bad information is a global mental health issue, and Veracity aims to solve that problem.
 
 
-### NEWPROFIT - https://www.newprofit.org/
+NEWPROFIT - https://www.newprofit.org/
 
 NEWPROFIT focuses on funding social entrepreneurs driven to solving social problems of the day to advance equity and opportunity in America. The amount of division in the United States qualifies as a social problem with imminent and dangerous ramifications. Veracity aims to provide an equitable service because we have no agenda other than providing facts, and facts do not discriminate.
 
