@@ -58,7 +58,7 @@ The Bill & Melinda Gates Foundation has a program called The Opportunity Atlas w
 
 NEWPROFIT - https://www.newprofit.org/
 
-NEWPROFIT focuses on funding social entrepreneurs driven to solving social problems of the day to advance equity and opportunity in America. The amount of division in the United States qualifies as a social problem with imminent and dangerous ramifications. The aim of Veracity aims to provide an equitable service because we have no agenda other than providing facts, and facts do not discriminate.
+NEWPROFIT focuses on funding social entrepreneurs driven to solving social problems of the day to advance equity and opportunity in America. The amount of division in the United States qualifies as a social problem with imminent and dangerous ramifications. Veracity aims to provide an equitable service because we have no agenda other than providing facts, and facts do not discriminate.
 
 ## Donations From Individuals and Other Sources
 
