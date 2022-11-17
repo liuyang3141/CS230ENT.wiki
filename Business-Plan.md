@@ -43,7 +43,7 @@ INDIEGOGO -  https://www.indiegogo.com/
 
 KickStarter -  https://www.kickstarter.com/
 
-Mightcause - https://www.mightycause.com/
+Mightycause - https://www.mightycause.com/
 
 ## Non-profit VC
 
