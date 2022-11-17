@@ -3,12 +3,11 @@
 
 #### We Are Not The Arbiter of Facts
 
-Although Veracity aims to provide an easy, time saving, and unbiased way for people to differentiate between fact and fiction in multiple media formats, we do not decide what is fact and what is fiction. That responsibility ultimately rests with the people, and our platform is just a tool available to our users in their path of discovery. We will however, offer a procedure for users that disagree with Veracity's analysis. Users who disagree with any given result provided by Veracity can contest it by submitting their credible sources that argue for a different set a facts. We will have a dedicated team devoted to ensuring that all credible contested results are investigated, and if it is proved that our results are wrong, we will notify the user of our decision to correct our result, and credit the result to the user in future searches. The user will have the ability to choose between using their real name, username, or a general mention that protects the user's privacy.
-
+Although Veracity aims to provide an easy, time saving, and unbiased way for people to differentiate between fact and fiction in multiple media formats, we do not decide what is fact and what is fiction. That responsibility ultimately rests with the people, and our platform is just a tool available to our users in their path of discovery.
 
 #### Civility
 
-We realize that the core function of Veracity will not render a favorable view for all involved, as deciding something is factual can include other views on the subject matter being labeled not factual. However, due to the incivility of our current society, where so many things are dramatized, hyperbolized, and politicized, people's emotions can run high, leading to incivility. At Veracity, we will make best efforts to remain unbiased and civil in all manner of conduct.
+We realize that the core function of Veracity will not render a favorable view for all involved, as deciding something is factual can include other views on the subject matter being labeled as not factual. In our current political climate, where so many things are dramatized, hyperbolized, and politicized, people's emotions can run high, leading to incivility. At Veracity, we will make best efforts to remain unbiased and civil in all manner of conduct.
 
 #### Communication
 
