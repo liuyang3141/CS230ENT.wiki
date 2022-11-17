@@ -75,7 +75,7 @@ Many websites have a donation page, such as factcheck.org. The Veracity app and 
 </td>
 
 
-<td>Yang is a 4th year computer science major at California State University East Bay. Yang is passionate about social issues regarding equity, economic, and politics. His goal is to solve social issues by applying technology in innovative ways that uplift and unite societies. It was his passion that gave impetus to Veracity. 
+<td>Yang is a 4th year computer science major at California State University East Bay. Yang is passionate about social issues regarding equity, economics, and politics. His goal is to solve social issues by applying technology in innovative ways that uplift and unite societies. It was his passion that gave impetus to Veracity. 
 </td>
 </tr>
 </tbody>
