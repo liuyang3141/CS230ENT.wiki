@@ -6,30 +6,27 @@ Habitual observance of truth in speech or statement, truthfulness. Conformity to
 
 ## Goals
 
-Create a non-profit company with the goal of verifying articles of information for facts and sift out falsehoods easily, quickly, and reliably in a world where misinformation, half truths, deep fakes, and lies abound. Currently, many people rely on search engines and social media as a source of information. However, these sources provide a different set of search results based on criteria such as user, their search history, location, etc.
+Create a non-profit company with the goal of verifying articles of information for facts and sift out falsehoods easily, quickly, and reliably in a world where misinformation and lies. Many people rely on search engines and social media as a source of information. However, these sources provide a differing search results based on multiple criteria such as user preference, search history, location, etc.
 
-Veracity will employ pioneers in AI, machine learning, data scientists and software engineers to create a system to analyze articles of information and compare them with a database of facts/information gathered by our team of dedicated journalists and reporters with a passion for the company's vision. The Veracity system will not just be an AI, but one with personality that interacts with our users during each visit to ensure a pleasant and helpful experience.
+Veracity will employ pioneers in AI and machine learning, data scientists, and software engineers to create a system for analyzing articles of information and compare them against a database of facts and information gathered by our team of dedicated journalists and reporters. The Veracity system will not just be an AI, but one with personality that interacts with our users during each visit to ensure a pleasant and helpful experience.
 
-With the aid of the Veracity app and website, users have another tool at their disposal to make informed decisions. Users can deploy Veracity to fact check social media postings, political pundits, news organizations, or blogs. The Veracity AI will rate the accuracy of articles of information based on a familiar five star system. In addition, Veracity will highlight portions of the article or time stamp video and audio that it has information on. Veracity will provide a list of credible and verifiable sources that confirm or contradict the highlighted or time stamped portions.
+With the aid of Veracity, users have another tool at their disposal to make informed decisions. Users can deploy Veracity to fact check social media postings, political commentary, news, or blogs by submitting articles of information for analysis through our app or website that operates much like a search engine. The Veracity AI will rate the accuracy of articles of information based on a familiar five star system. In addition, Veracity will highlight portions of the article, or time stamp video and audio that it has information on. Veracity will provide a list of credible and verifiable sources that confirm or contradict the indicated sections. Veracity will devote resources on subjects that users search for the most, therefore, delivering information most relevant to our users. 
 
-Users can submit their articles of information for analysis through our website that operates much like a search engine. Veracity reporter and journalists will devote their resources on subjects that users search for the most, therefore, Veracity can truly deliver information relevant to our users. Veracity will initially cover local politics in California, then it will expand with additional features such as interviews of local members of government, followed by analysis of the interviews in podcasts. Veracity will expand to include additional states based on results from user votes, and will eventually provide national coverage of politics. Moreover, Veracity will also expand topic of search outside of politics at some point. Veracity will eventually be a search engine that people can rely on for factual information. Search results won't exclude website with non-factual content, but it will be sorted by our five star rating system where the highest rated results will appear at the top of the list. Finally, after the launch of the search engine platform, Veracity will become a televised national news network.
+Veracity will initially cover local politics in California, then it will expand with additional features such as interviews of local members of government, followed by analysis of the interviews in podcasts. Veracity will expand to include additional states based on results from user votes, and will eventually provide national coverage of politics. Moreover, Veracity will expand coverage outside of politics at some point. Veracity will eventually be a search engine that people can rely on for factual information. Search results won't exclude website with non-factual content, but it will be sorted by our five star rating system where the highest rated results will appear at the top of the list. Finally, after the launch of the search engine platform, Veracity will become a televised national news network.
 
 ## Origins
 
 Since the 2016 presidential election, there has never been a time when our country's been more divided, except for periods before and during the American Civil War. One of the main reasons for our division is that our political parties seem to be operating on separate sets of information. These sets of information distributed by the mass media are sometimes designed to vilify the other party with hyperbole, half truths, misleading information, and lies designed to confuse and enrage voters. The consequences of such actions were on display during the January 6th 2021 attack on the U.S. Capitol. It was clear that the path our country was on is not tenable, and something has to change.
 
-
 ## Purpose, Values, and Mission
 
-The purpose of Veracity is to allow people to discern if an article of information such as text, audio, or video, is factual, so that we can resume civil discourse with the same set of facts that do not aim to vilify others and divide. Mass media is currently the source of of much division in our country. By providing factual information to users, civil political discourse may resume, users can make informed decisions, and our societies can begin the road to healing and become more unified.
+Mass media is currently the source of of much division in our country. The purpose of Veracity is to allow people to discern if an article contains factual information. That way, we can resume civil discourse with the same set of facts that do not aim to divide and vilify.
 
-At Veracity, we value facts, honesty, humility, different perspectives, unity, and the ability to disagree with a point of view but still value differing opinions.
+At Veracity, we value facts, honesty, humility, unity and different perspectives.
 
 Our mission is to, as much as possible and ethical, compile a comprehensive set of facts with the help of AI, machine learning, journalists and reporters, that is easily accessible to our users.
 
-
 # External Opportunities That Exist
-
 
 ## Co-marketing
 
@@ -47,16 +44,16 @@ Mightycause - https://www.mightycause.com/
 
 ## Non-profit VC
 
-Andreessen Horowitz's Talent x Opportunity Initiative - https://a16z.com/talent-x-opportunity/
+### Andreessen Horowitz's Talent x Opportunity Initiative - https://a16z.com/talent-x-opportunity/
 
 Talent x Opportunity Initiative focuses on funding emerging cultural geniuses because this is an area with a lack of resource and development compared to the technology field.
 
-Bill & Melinda Gates Foundation - https://www.gatesfoundation.org/
+### Bill & Melinda Gates Foundation - https://www.gatesfoundation.org/
 
 The Bill & Melinda Gates Foundation has a program called The Opportunity Atlas with the aim to increase economic mobility for Americans. The foundation employed experts to separate myth from reality at the granular scale to map out mobility opportunities in America. Our goals align with their drive for facts and their heavy emphasis on medical/health research and development. Because the social division created due to bad information is a global mental health issue, and Veracity aims to solve that problem.
 
 
-NEWPROFIT - https://www.newprofit.org/
+### NEWPROFIT - https://www.newprofit.org/
 
 NEWPROFIT focuses on funding social entrepreneurs driven to solving social problems of the day to advance equity and opportunity in America. The amount of division in the United States qualifies as a social problem with imminent and dangerous ramifications. Veracity aims to provide an equitable service because we have no agenda other than providing facts, and facts do not discriminate.
 
