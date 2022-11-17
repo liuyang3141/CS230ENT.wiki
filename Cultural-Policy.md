@@ -1,6 +1,6 @@
 # Core Values
 
-At Veracity, inclusiveness, honesty, integrity, humility, unity, and different perspectives.
+At Veracity, we value inclusiveness, honesty and different perspective. People come from all walks of life, and each of us bring valuable experience and wisdom to the table. Therefore, we do not discriminate based on political affiliation, race, culture, sex, gender, or sexual orientation. The core of our expectation is that people can have any opinion as long as it is supported by logic, evidence, and ethics.
 
 # Motivation
 
