@@ -1,6 +1,5 @@
 # Veracity
 
-noun, plural
 Habitual observance of truth in speech or statement, truthfulness. Conformity to truth or fact, accuracy.
 
 # Long-Term Vision Statement
