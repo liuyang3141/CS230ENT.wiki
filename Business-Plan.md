@@ -15,11 +15,6 @@ Since the 2016 presidential election, there has never been a time when our count
 
 ## Purpose, Values, and Mission
 
-
-How do we unite people instead of divide?
-
-How do we resume civil discourse?
-
 The purpose of Veracity is to allow people to discern if an article of information such as, text, audio or video, is factual, so that we can resume civil discourse with the same set of facts that do not aim to vilify the others and divide the people. Mass media is currently the source of of much division in our country. By providing factual information to users, civil political discourse may resume, users can make informed decisions, and our societies can begin the road to healing and become more unified.
 
 At Veracity, we value facts, honesty, humility, different perspectives, unity, and the ability to disagree with a point of view but still value differing opinions.
