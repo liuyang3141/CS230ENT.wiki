@@ -1,8 +1,6 @@
 # Core Values
 
-
-At Veracity, we value facts, honest, integrity, humility, different perspectives, unity and the ability to disagree but still value a differing opinion. Whenever people think about political, social, cultural, economic, and scientific issues or when there's new development in world events, we want people to come to Veracity for complete, accurate, and unbiased information.
-
+At Veracity, inclusiveness, honesty, integrity, humility, unity, and different perspectives.
 
 # Motivation
 
