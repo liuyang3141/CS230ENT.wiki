@@ -8,7 +8,7 @@ Although Veracity aims to provide an easy, time saving, and unbiased way for peo
 
 #### Civility
 
-We realize that the core function of Veracity will not render a favorable view for all involved, as deciding something is factual can include other views on the subject matter being labeled not factual. However, due to the incivility of our current society, where so many things are dramatized, hyperbolized, and politicized, people's emotions can run high, leading to incivility. We Veracity will make a best efforts to remain unbiased and civil in all matters of conduct.
+We realize that the core function of Veracity will not render a favorable view for all involved, as deciding something is factual can include other views on the subject matter being labeled not factual. However, due to the incivility of our current society, where so many things are dramatized, hyperbolized, and politicized, people's emotions can run high, leading to incivility. At Veracity, we will make best efforts to remain unbiased and civil in all manner of conduct.
 
 #### Communication
 
