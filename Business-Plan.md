@@ -86,7 +86,7 @@ Veracity 7 Year OKR - https://docs.google.com/presentation/d/1TCuVdZ816sJjiGzCbh
 
 Case Studies -
 
-One company that that advertises itself as a fact checker is Snopes at www.snopes.com. Their co-founder was David Mikkelson was caught plagiarizing 60 articles from other news sites. This story was covered by the New York Times, https://www.nytimes.com/2021/08/13/business/media/snopes-plagiarism-David-Mikkelson.html
+One company that that advertises itself as a fact checker is Snopes at www.snopes.com. Their co-founder, David Mikkelson was caught plagiarizing 60 articles from other news sites. This story was covered by the New York Times, https://www.nytimes.com/2021/08/13/business/media/snopes-plagiarism-David-Mikkelson.html
 
 At Veracity, we value honesty and integrity, and will go to great lengths to be ethical in our fact checking process. If we use information from another source, we'd get permission from the publisher and disclose to our users where the information originated. 
 
