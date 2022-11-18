@@ -6,7 +6,7 @@ Habitual observance of truth in speech or statement, truthfulness. Conformity to
 
 ## Goals
 
-Create a non-profit company with the goal of verifying articles of information for facts and sift out falsehoods easily, quickly, and reliably in a world where misinformation and lies. Many people rely on search engines and social media as a source of information. However, these sources provide a differing search results based on multiple criteria such as user preference, search history, location, etc.
+Create a non-profit company with the goal of verifying articles of information for facts and sift out falsehoods easily, quickly, and reliably in a world of misinformation and lies. Many people rely on search engines and social media as a source of information. However, these sources provide a differing search results based on multiple criteria such as user preference, search history, location, etc.
 
 Veracity will employ pioneers in AI and machine learning, data scientists, and software engineers to create a system for analyzing articles of information and compare them against a database of facts and information gathered by our team of dedicated journalists and reporters. The Veracity system will not just be an AI, but one with personality that interacts with our users during each visit to ensure a pleasant and helpful experience.
 
