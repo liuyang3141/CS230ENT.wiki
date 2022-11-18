@@ -6,23 +6,23 @@ Habitual observance of truth in speech or statement, truthfulness. Conformity to
 
 ## Goals
 
-Create a non-profit company to verify articles of information for facts and sift out falsehoods easily, quickly, and reliably in a world of misinformation and lies. Many people rely on search engines and social media as a source of information. However, these sources provide a differing search results based on multiple criteria such as user preference, search history, location, etc.
+Create a non-profit company to fact check articles of information easily, quickly, and reliably in a world of misinformation and lies. Many people rely on search engines and social media as a source of information. However, these sources provide a differing search results based on multiple criteria such as user preference, search history, location, etc.
 
 Veracity will employ pioneers in AI and machine learning, data scientists, and software engineers to create a system for analyzing articles of information and compare them against a database of facts and information gathered by our team of journalists and reporters. 
 
-With the aid of Veracity, users have another tool at their disposal to make informed decisions. Users can deploy Veracity to fact check social media postings, political commentary, news, or blogs by submitting articles of information for analysis through our app or website. The Veracity AI will rate the accuracy on articles of information based on a familiar five star system. Veracity will provide a list of credible and verifiable sources that confirm or contradict the provided article of information.
+With the aid of Veracity, users have another tool at their disposal to make informed decisions. Users can deploy Veracity to fact check social media postings, political commentary, news, or blogs by submitting articles of information for analysis through our app or website. The Veracity AI will rate the accuracy on articles of information based on a familiar five star system, and it will provide a list of credible and verifiable sources that confirm or contradict the provided article.
 
-Veracity will initially cover local politics in California, then it will expand with additional features such as interviews of local members of government, followed by analysis of the interviews in podcasts. Veracity will expand to include additional states based on results from user votes, and will eventually provide national coverage of politics. Moreover, Veracity will expand coverage outside of politics at some point. Veracity will eventually be a search engine that people can rely on for factual information. Finally, after the launch of the search engine platform, Veracity will expand to also become a televised national news network.
+Veracity will initially cover local politics in California, then it will expand with additional features such as interviews of local members of government, followed by analysis of said interviews in podcast form. Veracity will expand coverage other other states, which will be determined by user votes. Moreover, Veracity will broaden coverage beyond politics at some point to include topics such as drugs, food, and cosmetic products. Veracity will eventually feature a search engine that people can rely on for factual information. Finally, Veracity will launch its own televised national news network.
 
 ## Origins
 
-Since the 2016 presidential election, there has never been a time when our country's been more divided, except for periods before and during the American Civil War. One of the main reasons for our division is that our political parties seem to be operating on separate sets of information. These sets of information distributed by the mass media are sometimes designed to vilify the other party with hyperbole, half truths, misleading information, and lies designed to confuse and enrage voters. The consequences of such actions were on display during the January 6th 2021 attack on the U.S. Capitol. It was clear that the path our country was on is not tenable, and something has to change.
+Since the 2016 presidential election, there has never been a time when our country's been more divided, except for periods before and during the American Civil War. One of the main reasons for our division is that our political parties seem to be operating on separate sets of information. News and commentary distributed by the mass media are sometimes designed to vilify the other party with hyperbole, half truths, misleading information, and lies. The consequences of such actions were on display during the January 6th 2021 attack on the U.S. Capitol. It was clear that the path our country was on is not tenable, and something has to change.
 
 ## Purpose, Values, and Mission
 
-Mass media is currently the source of of much division in our country. The purpose of Veracity is to allow people to discern if an article contains factual information. That way, we can resume civil discourse with the same set of facts that do not aim to divide and vilify.
+Mass media is the source of much division in our country. The purpose of Veracity is to allow people to discern if an article contains factual information. That way, we can resume civil discourse with the same set of facts that do not aim to divide and vilify.
 
-At Veracity, we value facts, honesty, humility, unity and different perspectives.
+At Veracity, we value facts, honesty, humility, unity, and different perspectives.
 
 Our mission is to, as much as possible and ethical, compile a comprehensive set of facts with the help of AI, machine learning, journalists and reporters, that is easily accessible to our users.
 
@@ -79,7 +79,6 @@ Many websites have a donation page, such as factcheck.org. The Veracity app and 
 </tbody>
 </table>
 
-
 # Strategy
 
 Veracity 7 Year OKR - https://docs.google.com/presentation/d/1TCuVdZ816sJjiGzCbhme3hij5pRQzNg6Xp8zD-aRal4/edit?usp=sharing
@@ -90,17 +89,17 @@ One company that that advertises itself as a fact checker is Snopes at www.snope
 
 At Veracity, we value honesty and integrity, and will go to great lengths to be ethical in our fact checking process. If we use information from another source, we'd get permission from the publisher and disclose to our users where the information originated. 
 
-Another company that advertises itself as a fact checker is FactChecker.org. They have donation page on their website that users and other sources can donate to their cause. One thing they did was to publish their entire financial record starting from their inception, which includes donations over $1000 from individuals and other sources. They state on their website,  "We, do not seek and have never accepted, directly or indirectly, from unions, partisan organizations or advocacy groups. We do not accept funds from corporations with the exception of Facebook, which provides funding as part of Facebook's initiative to debunk viral deceptions, and Google, which provided a one-time grant to support our COVID-19 coverage in 2020. Neither corporation seeks nor is given any control over our editorial decision."
+Another company that advertises itself as a fact checker is FactChecker.org. They have donation page on their website that users and other sources can donate to their cause. One thing they did was to publish their entire financial record starting from their inception, which includes donations over $1000 from individuals and other sources. They state on their website that they do not accept donations from partisan groups or corporations, and their donors does not have influence over editorial decisions.
 
 I believe this level of transparency is to be lauded and emulated. However, at Veracity, we will accept donations from any source with the explicit understanding that a donation does not give the donors any control or leverage over our editorials.
 
 It has been said that fact checking does not scale, as traditional fact checking produces one article at a time about one particular event, thus making this model of fact checking cost inefficient. Moreover, there is also the issue of trust, where users believe that the fact checkers are biased. This research is shown in, https://www.science.org/doi/10.1126/sciadv.abf4393.
 
-However, Veracity will employ AI and machine learning to connect the dots and cross reference all the research done by our journalists as well as other trusted sources in order to synthesize new fact checked results, thus enable scaling. This strategy becomes more and more effective as our database of research grows. 
+However, Veracity will employ AI and machine learning to connect the dots and cross reference all the research in our database, as well as other trusted sources in order to synthesize new results, thus enable scaling. This strategy becomes more and more effective as our database of research grows. 
 
-In addition, we garner user trust by harnessing wisdom of the crowd, as users can submit their own research to contest the our results by clicking the contest result button that appear below the list of sources we provide to back up our claims. Each qualifying case will be evaluated, and if we are indeed wrong, the database will be updated with the new information. The user who submitted the research will be given credit on future posting of the result. We highly encourage users to use this function to help us provide accurate information.
+In addition, we garner user trust by harnessing wisdom of the crowd, as users can submit their own research to contest the our results. Each qualifying case will be evaluated, and if we are indeed wrong, the database will be updated with the new information. The user who submitted the research will be given credit on future posting of the result. We highly encourage users to use this function to help us provide accurate information.
 
-Veracity differs from our competition in that we encourage user participation and we provide extensive media coverage on top of our fact checking platform. We provide weekly video interviews of local politicians, which includes commentary and discussion from our host, political scholars, and political experts from different political parties. In addition, we provide weekly podcasts that offer analysis of the weekly video interviews to provide an additional layer of coverage to help our users better understand what transpired. We will eventually leverage our expansive media coverage to launch our own national televised news network. 
+Veracity differs from our competition in that we encourage user participation and we provide extensive media coverage on top of our fact checking platform. We provide weekly video interviews of local politicians, which includes commentary and discussions with political scholars and experts from different political parties and organizations. In addition, we provide weekly podcasts that offer analysis of the weekly video interviews to provide an additional layer of coverage to help our users better understand what transpired. We will eventually leverage our expansive media coverage to launch our own national televised news network. 
 
 # Slogan
 
