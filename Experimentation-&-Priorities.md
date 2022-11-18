@@ -14,7 +14,7 @@ The key results below can be measured with built in data tracking metric in our 
 We can also ask our user to fill out surveys on how many times they use Veracity every month, how they rate our service, and how likely they are to recommend us to other people. We can use these surveys to create projected growth charts and use the expertise of our board members to plan the expansion of Veracity accordingly. 
 
 
-Error rates can be estimated by how many times our user submits count claims to our results that are verified to be accurate. Error rate could be estimated by
+Error rates can be estimated by how many times user submits valid counter claims against our results. Error rate could be estimated by
 number of verified counter claims / total number of results provided to all users = error rate.
 
 
