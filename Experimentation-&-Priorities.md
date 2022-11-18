@@ -1,7 +1,7 @@
 # Experimentation
 
 
-The key results below can be measured with built in data tracking metric in our app and website to count number of active users at any given time, how many register users we have, how many views and listens for video interviews and podcast analysis that includes the duration of each individual view or listen.
+The key results below can be measured with built in data tracking metric in our app and website to count number of active users at any given time, how many registered users we have, and how many views and listens to video interviews and podcast analysis. These metrics would also include the duration of each individual view or listen.
 
 * Attain 30 million monthly visitors to our app/website
 * Attain 5 million registered users
