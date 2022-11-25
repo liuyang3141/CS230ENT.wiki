@@ -1,6 +1,5 @@
-# Veracity
-
-Habitual observance of truth in speech or statement, truthfulness. Conformity to truth or fact, accuracy.
+# Company Name
+Company name is Veracity - Habitual observance of truth in speech or statement, truthfulness. Conformity to truth or fact, accuracy.
 
 # Long-Term Vision Statement
 
